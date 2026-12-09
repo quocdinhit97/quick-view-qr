@@ -6,3 +6,6 @@ dist
 .DS_Store
 web-ext.config.ts
 *.zip
+
+# Store submission notes, kept local only
+docs/chrome-web-store.md
