@@ -1,0 +1,17 @@
+{
+  "extName": {
+    "message": "ViewQR"
+  },
+  "extDescription": {
+    "message": "Quét mã QR và mã vạch trên mọi trang, đọc VietQR chuyển khoản, lưu lịch sử riêng tư. Hoạt động offline."
+  },
+  "actionTitle": {
+    "message": "ViewQR"
+  },
+  "cmdStartSnip": {
+    "message": "Chọn vùng để quét"
+  },
+  "cmdScanViewport": {
+    "message": "Quét toàn bộ trang đang xem"
+  }
+}

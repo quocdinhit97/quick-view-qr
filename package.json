@@ -1,0 +1,34 @@
+{
+  "name": "view-qr",
+  "description": "ViewQR: scan, understand and save QR codes and barcodes on any web page.",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "wxt",
+    "dev:firefox": "wxt -b firefox --mv3",
+    "dev:edge": "wxt -b edge",
+    "build": "npm run build:chrome && npm run build:firefox && npm run build:edge",
+    "build:chrome": "wxt build -b chrome",
+    "build:firefox": "wxt build -b firefox --mv3",
+    "build:edge": "wxt build -b edge",
+    "build:safari": "wxt build -b safari",
+    "zip": "wxt zip -b chrome && wxt zip -b firefox --mv3 && wxt zip -b edge",
+    "safari:convert": "xcrun safari-web-extension-converter .output/safari-mv3 --project-location .output/safari-xcode --app-name ViewQR",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "postinstall": "wxt prepare"
+  },
+  "dependencies": {
+    "preact": "^11.3.0",
+    "qrcode": "^1.5.4",
+    "zxing-wasm": "^3.1.8"
+  },
+  "devDependencies": {
+    "@types/qrcode": "^1.5.6",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2",
+    "wxt": "^0.21.5"
+  }
+}

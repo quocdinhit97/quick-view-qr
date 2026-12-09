@@ -1,0 +1,17 @@
+{
+  "extName": {
+    "message": "ViewQR"
+  },
+  "extDescription": {
+    "message": "Scan QR codes and barcodes on any page, read VietQR transfers, and keep a private history. Works offline."
+  },
+  "actionTitle": {
+    "message": "ViewQR"
+  },
+  "cmdStartSnip": {
+    "message": "Select an area to scan"
+  },
+  "cmdScanViewport": {
+    "message": "Scan the whole visible page"
+  }
+}
